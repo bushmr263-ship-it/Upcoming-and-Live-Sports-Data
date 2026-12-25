@@ -2,82 +2,12 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Shawon",
   "telegram_channel": "https://t.me/+VqDOF_-beaQyMWY1",
-  "last_update_time": "04:29:37 AM 25-12-2026",
+  "last_update_time": "09:38:19 AM 25-12-2026",
   "total_matches": 96,
-  "live_match": 2,
+  "live_match": 1,
   "matches": [
     {
       "status": "LIVE",
-      "Category": "Boxing",
-      "event_name": "Jack Paul vs Cedric Doumbe",
-      "eventInfo": {
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "eventName": "MVP",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "2026-12-25 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN PPV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "DAZN FHD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "DAZN SD",
-          "stream_url": ""
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Tulane Green Wave vs Wyoming Cowboys",
-      "eventInfo": {
-        "teamA": "Tulane Green Wave",
-        "teamB": "Wyoming Cowboys",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "2026-12-25 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "kid": "85b277daf5aae05833fe43a68f587968",
-          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/MMMMAAAa.m3u8"
-        }
-      ]
-    },
-    {
-      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Philadelphia Eagles vs Houston Texans",
       "eventInfo": {
@@ -97,19 +27,19 @@
           "key": "17d2ac8dbc5429bd70af3433aa12158d"
         },
         {
-          "channel_name": "TSN 3 SPORTS FHD",
+          "channel_name": "TSN SPORTS 3 AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "kid": "d3250252765347a0c2603c6cb4869f8c",
           "key": "0c19319460da7e9ed816db46ce839b37"
         },
         {
-          "channel_name": "TSN 4 SPORTS FHD",
+          "channel_name": "TSN SPORTS 4 AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "kid": "abc5b2883121012850ebda05b528c5ec",
           "key": "e5250924f4b738905f7163a0134587a7"
         },
         {
-          "channel_name": "TSN 5 SPORTS FHD",
+          "channel_name": "TSN SPORTS 5 AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
           "kid": "385ceb9714b75e0cef61254f80b31002",
           "key": "18dce92a2891fee68d21ede5173230f8"
@@ -121,12 +51,42 @@
           "key": "69d27c2c2b7de927d67aacc973259901"
         },
         {
+          "channel_name": "SporTV BR FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
+          "key": "8823f713ba6fdb9bbe0a2ad82d309a4b"
+        },
+        {
+          "channel_name": "NFL PRIME HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63390/load-playlist-multi?&.m3u8"
+        },
+        {
           "channel_name": "SM IPTV Live [FHD]",
           "stream_url": ""
         },
         {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63386/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63387/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 3 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63388/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "http://193.47.62.59/hls/SZZZZX.m3u8"
+        },
+        {
           "channel_name": "SM IPTV Live",
           "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.50/hls/SZZZZ.m3u8"
         }
       ]
     },
@@ -2988,7 +2948,77 @@
         },
         {
           "channel_name": "SM IPTV Live",
-          "stream_url": "http://193.47.62.41/hls/MMMM.m3u8"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "Boxing",
+      "event_name": "Jack Paul vs Cedric Doumbe",
+      "eventInfo": {
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "eventName": "MVP",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+        "startTime": "2026-12-25 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN PPV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "DAZN FHD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "DAZN SD",
+          "stream_url": ""
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8"
+        }
+      ]
+    },
+    {
+      "status": "FINISHED",
+      "Category": "American football",
+      "event_name": "Tulane Green Wave vs Wyoming Cowboys",
+      "eventInfo": {
+        "teamA": "Tulane Green Wave",
+        "teamB": "Wyoming Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4285/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4347/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "2026-12-25 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "kid": "85b277daf5aae05833fe43a68f587968",
+          "key": "d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/MMMMAAAa.m3u8"
         }
       ]
     }
